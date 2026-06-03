@@ -18,7 +18,7 @@ public class GestorUsuarios {
         ArrayList<Usuario> lista = Usuario.cargarDatos(fichero);
         int opcion = -1;
         
-        while (opcion != 0) {
+         while (opcion != 0) {
             // Menú
             System.out.println("\n--- MENÚ ---");
             System.out.println("1. Mostrar usuarios");
